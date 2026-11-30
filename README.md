@@ -7,14 +7,14 @@
 <p align="center"><b>Fast Amazon Quick View with monthly sales estimates, BSR, Buy Box and FBA &amp; FBM sellers.</b></p>
 
 <p align="center">
-  <a href="https://chromewebstore.google.com/detail/YOUR-EXTENSION-ID">Get it on the Chrome Web Store</a> ·
+  <a href="https://chromewebstore.google.com/detail/shelfview/oakleeobaiaaneklpbgichcmdinodojf">Get it on the Chrome Web Store</a> ·
   <a href="https://ecomstool.github.io/shelfview/">Website</a> ·
   <a href="PRIVACY.md">Privacy policy</a>
 </p>
 
 ![ShelfView on Amazon search results](docs/screenshot.png)
 
-ShelfView adds one clean box under every product on Amazon search and Best Sellers pages:
+ShelfView adds one clean box under every product on Amazon search and Best Sellers pages, and a compact box under the title on product pages:
 
 - **Best Sellers Rank** – main category and sub-category
 - **Estimated monthly sales** – no login, no subscription

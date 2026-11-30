@@ -1,8 +1,8 @@
 # ShelfView Privacy Policy
 
-**Effective date:** November 27, 2026
+**Effective date:** December 1, 2026
 
-ShelfView ("the extension") is a Chrome extension that shows product information under search results on Amazon websites. This policy explains what the extension does with data.
+ShelfView ("the extension") is a Chrome extension that shows product information under search results and on product pages on Amazon websites. This policy explains what the extension does with data.
 
 ## Summary
 
@@ -19,7 +19,11 @@ When you open an Amazon search, Best Sellers, New Releases or Movers & Shakers p
 
 It also reads the "bought in past month" text that Amazon shows on the search page, to estimate monthly sales.
 
-These requests go directly from your browser to Amazon, the same way they would if you opened those pages yourself. ShelfView does not run on product, cart, checkout or sign-in pages.
+When you open a product page, ShelfView reads the Best Sellers Rank, brand, date first available and "bought in past month" text from that page itself, and the product's "All offers" list from Amazon.
+
+When Amazon does not show a date first available, ShelfView estimates the year from the product's ASIN, inside your browser.
+
+These requests go directly from your browser to Amazon, the same way they would if you opened those pages yourself. ShelfView does not run on cart, checkout or sign-in pages.
 
 ## What the extension stores
 
@@ -41,7 +45,7 @@ If Chrome sync is turned on, Google may sync your settings between your own brow
 ## Permissions
 
 - **storage** – to save your settings and the 12-hour product cache described above.
-- **Access to Amazon websites** – to show product information under search results and to read the product and offer pages listed above.
+- **Access to Amazon websites** – to show product information under search results and on product pages, and to read the product and offer pages listed above.
 
 ## Children
 
