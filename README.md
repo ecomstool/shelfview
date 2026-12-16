@@ -14,11 +14,11 @@
 
 ![ShelfView on Amazon search results](docs/screenshot.png)
 
-ShelfView adds one clean box under every product on Amazon search and Best Sellers pages, and a compact box under the title on product pages:
+ShelfView adds one clean box under every product on Amazon search and Best Sellers pages, a compact box under the title on product pages, and two short lines on the Seller Central inventory page:
 
 - **Best Sellers Rank** – main category and sub-category
 - **Estimated monthly sales** – no login, no subscription
-- **Buy Box owner** – Amazon, FBA or FBM
+- **Buy Box seller** – name with a blue tick (FBA), golden tick (the brand itself) or none (FBM)
 - **Amazon, FBA and FBM seller counts** – new offers only, each seller counted once
 - **ASIN** with one-click copy
 
